@@ -46,3 +46,10 @@ Features
 
 ### [**SEC1332C:** Level up your Response Actions: ](SEC1332C)
 #### Hands-on Building Splunk SOAR Apps using the SOAR App Wizard ##
+
+* * *
+
+## Other Talks
+
+### [**SEUWG:** Increasing search performance in Splunk](seuwg)
+#### IOC Searching
